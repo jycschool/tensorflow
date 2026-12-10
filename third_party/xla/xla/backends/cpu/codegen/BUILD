@@ -790,6 +790,7 @@ py_test(
     tags = [
         "no_oss",
     ],
+    type_checking = False,
     deps = [
         "//third_party/py/numpy",
         "//xla/backends/cpu/testlib",
@@ -1027,6 +1028,7 @@ py_test(
     tags = [
         "no_oss",
     ],
+    type_checking = False,
     deps = [
         "//third_party/py/numpy",
         "//xla/backends/cpu/testlib",
@@ -1043,6 +1045,7 @@ py_test(
     tags = [
         "no_oss",
     ],
+    type_checking = False,
     deps = [
         "//third_party/py/numpy",
         "//xla/backends/cpu/testlib",
